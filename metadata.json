@@ -1,0 +1,6 @@
+{
+  "name": "IGNOU Project Hub",
+  "description": "Find IGNOU Project Guides, Synopsis & Study Resources. A premium SaaS-style educational reference marketplace for students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
